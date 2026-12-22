@@ -12,6 +12,9 @@ permissions:
 jobs:
   refresh-feed:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tech-news-feed
 
     steps:
       - name: Checkout repository
@@ -22,6 +25,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: "pip"
+          cache-dependency-path: "tech-news-feed/pipeline/requirements.txt"
 
       - name: Install Python dependencies
         run: pip install -r pipeline/requirements.txt
