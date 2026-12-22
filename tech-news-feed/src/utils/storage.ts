@@ -1,0 +1,57 @@
+import { Article } from "../types";
+
+const READ_KEY = "tnf_read_ids_v1";
+const BOOKMARKS_KEY = "tnf_bookmarks_v1";
+const THEME_KEY = "tnf_theme_v1";
+
+export function loadReadIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(READ_KEY);
+    return raw ? new Set(JSON.parse(raw) as string[]) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+export function saveReadIds(ids: Set<string>): void {
+  try {
+    localStorage.setItem(READ_KEY, JSON.stringify([...ids]));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function loadBookmarks(): Record<string, Article> {
+  try {
+    const raw = localStorage.getItem(BOOKMARKS_KEY);
+    return raw ? (JSON.parse(raw) as Record<string, Article>) : {};
+  } catch {
+    return {};
+  }
+}
+
+export function saveBookmarks(bookmarks: Record<string, Article>): void {
+  try {
+    localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(bookmarks));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function loadTheme(): "dark" | "light" {
+  try {
+    const stored = localStorage.getItem(THEME_KEY);
+    if (stored === "light" || stored === "dark") return stored;
+    return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  } catch {
+    return "dark";
+  }
+}
+
+export function saveTheme(theme: "dark" | "light"): void {
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch {
+    // Ignore
+  }
+}

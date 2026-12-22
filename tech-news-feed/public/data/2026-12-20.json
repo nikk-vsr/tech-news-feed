@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:09:00+00:00",
+  "timezone": "Asia/Kolkata",
+  "article_count": 2,
+  "articles": [
+    {
+      "id": "starter-001",
+      "title": "Welcome to Your Daily Engineering & AI Feed",
+      "url": "https://github.com",
+      "source": "System Setup",
+      "published_at": "2026-12-20T06:09:00+00:00",
+      "category_id": "automotive",
+      "summary": "This is a starter placeholder entry. Once you push to GitHub, add your GEMINI_API_KEY secret, and run the Daily Tech News Feed Refresh workflow, live articles from your configured sources will appear here.",
+      "relevance_score": 10,
+      "is_top_pick": true,
+      "tags": ["setup", "starter"]
+    },
+    {
+      "id": "starter-002",
+      "title": "Customize Sources & Categories in config/sources.yaml",
+      "url": "https://github.com",
+      "source": "System Setup",
+      "published_at": "2026-12-20T06:09:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Coforge, Tata Elxsi, KPIT, Mercedes-Benz, and curated RSS feeds are pre-configured in config/sources.yaml. Add more company blogs or technical feeds anytime and the 7:00 PM IST workflow will pick them up automatically.",
+      "relevance_score": 9,
+      "is_top_pick": false,
+      "tags": ["config", "sources"]
+    }
+  ]
+}

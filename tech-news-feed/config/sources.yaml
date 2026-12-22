@@ -1,0 +1,123 @@
+# Tech News Feed Configuration
+# Edit this file to add/remove categories or news sources.
+
+timezone: "Asia/Kolkata"
+lookback_hours: 36          # Fetch articles from the past 36h to avoid timezone edge misses
+archive_retention_days: 45  # Keep 45 days of daily JSON files in public/data/
+gemini_model: "gemini-3.5-flash-lite"
+
+exclusions:
+  - "Stock price movements, share buybacks, quarterly earnings calls, dividends, and analyst ratings"
+  - "Routine corporate HR announcements, executive appointments, awards, and generic marketing PR"
+  - "Purely financial, legal, or M&A news with no technical or product engineering substance"
+
+categories:
+  - id: "automotive"
+    name: "Automotive"
+    description: "EVs, SDVs (Software-Defined Vehicles), ADAS, autonomous driving, automotive electronics, and OEM announcements."
+  - id: "motor-controls"
+    name: "Motor Controls"
+    description: "BLDC, PMSM, FOC, inverters, power electronics, actuators, and electric powertrain control."
+  - id: "edge-ai-inference"
+    name: "Edge AI Inference"
+    description: "TinyML, quantization, ONNX, TensorRT, NPU/MCU deployment, and low-latency on-device AI inference."
+  - id: "physical-ai"
+    name: "Physical AI"
+    description: "Embodied AI, robotics, sim-to-real, world models, VLA models, and autonomous physical systems."
+  - id: "machine-learning"
+    name: "Machine Learning"
+    description: "Classical ML, tabular/time-series models, MLOps, feature engineering, and applied ML research."
+  - id: "deep-learning"
+    name: "Deep Learning"
+    description: "Neural network architectures, transformers, foundation models, training techniques, and optimization."
+  - id: "controls"
+    name: "Controls"
+    description: "Control theory, MPC, PID, state estimation, Kalman filtering, digital twins, and closed-loop systems."
+  - id: "embedded-systems"
+    name: "Embedded Systems"
+    description: "MCUs, RTOS, AUTOSAR, CAN/LIN/Ethernet, firmware, C/C++/Rust for embedded, and hardware-software co-design."
+  - id: "physics-informed-ml"
+    name: "Physics-Informed ML"
+    description: "PINNs (Physics-Informed Neural Networks), neural operators, scientific ML, and hybrid physics-AI modeling."
+
+sources:
+  # --- Requested Company Websites (HTML / Sitemap Scrapers) ---
+  - name: "Coforge"
+    type: "html"
+    url: "https://www.coforge.com/what-we-know/blogs"
+    link_selector: "a[href*='/what-we-know/']"
+    default_category: "automotive"
+    tags: ["company-blog"]
+
+  - name: "Tata Elxsi"
+    type: "html"
+    url: "https://www.tataelxsi.com/insights"
+    link_selector: "a[href*='/insights/']"
+    default_category: "automotive"
+    tags: ["company-blog"]
+
+  - name: "KPIT"
+    type: "html"
+    url: "https://www.kpit.com/newsroom/"
+    link_selector: "a[href*='/newsroom/'], a[href*='/blog/']"
+    default_category: "automotive"
+    tags: ["company-blog"]
+
+  - name: "Mercedes-Benz"
+    type: "html"
+    url: "https://group.mercedes-benz.com/en/news/"
+    link_selector: "a[href*='/news/']"
+    default_category: "automotive"
+    tags: ["company-blog"]
+
+  # --- Curated Tech & Engineering RSS/Atom Feeds ---
+  - name: "NVIDIA Technical Blog"
+    type: "rss"
+    url: "https://developer.nvidia.com/blog/feed/"
+    tags: ["tech-blog", "edge-ai", "physical-ai"]
+
+  - name: "Embedded.com"
+    type: "rss"
+    url: "https://www.embedded.com/feed/"
+    tags: ["embedded-systems", "motor-controls"]
+
+  - name: "IEEE Spectrum"
+    type: "rss"
+    url: "https://spectrum.ieee.org/feeds/feed.rss"
+    tags: ["robotics", "automotive", "controls"]
+
+  - name: "Hugging Face Blog"
+    type: "rss"
+    url: "https://huggingface.co/blog/feed.xml"
+    tags: ["machine-learning", "deep-learning", "edge-ai"]
+
+  - name: "Google Research Blog"
+    type: "rss"
+    url: "https://research.google/blog/rss/"
+    tags: ["machine-learning", "deep-learning", "physical-ai"]
+
+  - name: "Hackaday"
+    type: "rss"
+    url: "https://hackaday.com/blog/feed/"
+    tags: ["embedded-systems", "motor-controls"]
+
+  - name: "MIT News - AI & Robotics"
+    type: "rss"
+    url: "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    tags: ["physical-ai", "physics-informed-ml", "deep-learning"]
+
+  # --- Google News RSS Queries (Backup for JS-heavy sites & broad coverage) ---
+  - name: "Google News - Target Companies"
+    type: "google_news"
+    query: '("KPIT" OR "Tata Elxsi" OR "Coforge" OR "Mercedes-Benz") (automotive OR SDV OR AI OR engineering OR software) -stock -earnings -share'
+    tags: ["company-news"]
+
+  - name: "Google News - Motor Controls & Embedded"
+    type: "google_news"
+    query: '("motor control" OR "BLDC" OR "PMSM" OR "AUTOSAR" OR "embedded systems" OR "RTOS") -stock -earnings'
+    tags: ["embedded-systems", "motor-controls"]
+
+  - name: "Google News - Physical & Edge AI"
+    type: "google_news"
+    query: '("Physical AI" OR "edge AI inference" OR "physics-informed neural" OR "embodied AI") -stock -earnings'
+    tags: ["physical-ai", "edge-ai", "physics-informed-ml"]

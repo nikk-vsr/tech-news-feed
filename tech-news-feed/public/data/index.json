@@ -1,0 +1,59 @@
+{
+  "latest_date": "2026-12-20",
+  "updated_at": "2026-12-20T06:09:00+00:00",
+  "timezone": "Asia/Kolkata",
+  "categories": [
+    {
+      "id": "automotive",
+      "name": "Automotive",
+      "description": "EVs, SDVs (Software-Defined Vehicles), ADAS, autonomous driving, automotive electronics, and OEM announcements."
+    },
+    {
+      "id": "motor-controls",
+      "name": "Motor Controls",
+      "description": "BLDC, PMSM, FOC, inverters, power electronics, actuators, and electric powertrain control."
+    },
+    {
+      "id": "edge-ai-inference",
+      "name": "Edge AI Inference",
+      "description": "TinyML, quantization, ONNX, TensorRT, NPU/MCU deployment, and low-latency on-device AI inference."
+    },
+    {
+      "id": "physical-ai",
+      "name": "Physical AI",
+      "description": "Embodied AI, robotics, sim-to-real, world models, VLA models, and autonomous physical systems."
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine Learning",
+      "description": "Classical ML, tabular/time-series models, MLOps, feature engineering, and applied ML research."
+    },
+    {
+      "id": "deep-learning",
+      "name": "Deep Learning",
+      "description": "Neural network architectures, transformers, foundation models, training techniques, and optimization."
+    },
+    {
+      "id": "controls",
+      "name": "Controls",
+      "description": "Control theory, MPC, PID, state estimation, Kalman filtering, digital twins, and closed-loop systems."
+    },
+    {
+      "id": "embedded-systems",
+      "name": "Embedded Systems",
+      "description": "MCUs, RTOS, AUTOSAR, CAN/LIN/Ethernet, firmware, C/C++/Rust for embedded, and hardware-software co-design."
+    },
+    {
+      "id": "physics-informed-ml",
+      "name": "Physics-Informed ML",
+      "description": "PINNs (Physics-Informed Neural Networks), neural operators, scientific ML, and hybrid physics-AI modeling."
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-12-20",
+      "article_count": 2
+    }
+  ],
+  "latest_count": 2
+}
