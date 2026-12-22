@@ -1,6 +1,6 @@
 {
-  "latest_date": "2026-12-20",
-  "updated_at": "2026-12-20T06:09:00+00:00",
+  "latest_date": "2026-12-22",
+  "updated_at": "2026-12-22T15:33:41.007115+00:00",
   "timezone": "Asia/Kolkata",
   "categories": [
     {
@@ -51,9 +51,13 @@
   ],
   "dates": [
     {
+      "date": "2026-12-22",
+      "article_count": 71
+    },
+    {
       "date": "2026-12-20",
       "article_count": 2
     }
   ],
-  "latest_count": 2
+  "latest_count": 71
 }
