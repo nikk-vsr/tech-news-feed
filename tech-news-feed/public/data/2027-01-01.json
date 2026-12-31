@@ -1,0 +1,958 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T20:39:33.257728+00:00",
+  "timezone": "Asia/Kolkata",
+  "article_count": 64,
+  "articles": [
+    {
+      "id": "2e530aeae442",
+      "title": "Tata Elxsi | Blogs",
+      "url": "https://www.tataelxsi.com/insights/blog",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:19.835027+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "cbd361c3eec3",
+      "title": "Tata Elxsi Expert Talks | AI, Design and Engineering Insights",
+      "url": "https://www.tataelxsi.com/insights/webinar",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:20.223712+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "130436b27332",
+      "title": "Tata Elxsi | Perspectives",
+      "url": "https://www.tataelxsi.com/insights/perspective",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:20.609229+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "2dda5e6197f6",
+      "title": "Tata Elxsi | Whitepapers",
+      "url": "https://www.tataelxsi.com/insights/whitepaper",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:21.006785+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "9baa1abd7ce7",
+      "title": "Tata Elxsi | Case Studies",
+      "url": "https://www.tataelxsi.com/insights/case-study",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:21.410629+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "6cc75668e4f1",
+      "title": "Tata Elxsi | Application Notes",
+      "url": "https://www.tataelxsi.com/insights/application-note",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:21.794116+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "d259983e7753",
+      "title": "Tata Elxsi | Business Scenarios",
+      "url": "https://www.tataelxsi.com/insights/business-scenario",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:22.172554+00:00",
+      "category_id": "automotive",
+      "summary": "- What we do - Industries - Platforms * Explore more of our products and platforms in your chosen industry page - Capabilities - Lean Forward - Careers - About - Investors - Contact Us",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "adcfc9c50907",
+      "title": "AIOps for telecom network assurance: cut outages and MTTR",
+      "url": "https://www.tataelxsi.com/insights/blog/telecom-service-assurance-with-aiops-cutting-network-outages-and-mttr",
+      "source": "Tata Elxsi",
+      "published_at": "2026-12-31T20:39:22.579660+00:00",
+      "category_id": "automotive",
+      "summary": "Telecom operators that cut network outages and mean time to repair (MTTR) usually get two layers of assurance working together. Network assurance is about the network equipment. It helps the team spot a fault and pinpoint where it is (mean time to detect, MTTD...",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "3004490075f9",
+      "title": "Press Release",
+      "url": "https://www.kpit.com/newsroom/press-release",
+      "source": "KPIT",
+      "published_at": "2026-12-31T20:39:24.706152+00:00",
+      "category_id": "automotive",
+      "summary": "KPIT acquires Caresoft Global Engineering Solutions Business to deliver Enhanced Cost Optimization and Innovative Engineering Solutions to Trucks, Off-highway, and Mobility players Frost & Sullivan selects KPIT Technologies for the prestigious 2021 Global Over...",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "c208c3c41e03",
+      "title": "KPIT in News",
+      "url": "https://www.kpit.com/newsroom/kpit-in-news",
+      "source": "KPIT",
+      "published_at": "2026-12-31T20:39:25.957837+00:00",
+      "category_id": "motor-controls",
+      "summary": "KPIT Worldwide KPIT Europe KPIT Worldwide KPIT China KPIT Tunisia Happenings at KPIT WhatsUp @ KPIT KPIT Shodh Awards KPIT Sparkle KPIT STEM Dialogues Mobility Passenger Cars Trucks Off-highway vehicles Expertise Domain Applications Autonomous Driving & ADAS B...",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "b8c37b3312d7",
+      "title": "Newsroom",
+      "url": "https://www.kpit.com/de/newsroom",
+      "source": "KPIT",
+      "published_at": "2026-12-31T20:39:28.579765+00:00",
+      "category_id": "automotive",
+      "summary": "- Mobilität - Expertise Anwendungsbereiche Vehicle.OS Software, Embedded & Smart Engineering - Insights - Unternehmen - Karriere - Investoren [contact-form-7 id=\"bf8e933\" title=\"Leo9 Feedback\"] Ihr Feedback-Formular wurde erfolgreich abgeschickt! Wir verwenden...",
+      "relevance_score": 7,
+      "is_top_pick": true,
+      "tags": [
+        "company-blog"
+      ]
+    },
+    {
+      "id": "59dd3f148299",
+      "title": "MIPI Alliance Explores Standardized Die-to-Die Interface Solutions",
+      "url": "https://www.embedded.com/mipi-alliance-explores-standardized-die-to-die-interface-solutions/",
+      "source": "Embedded.com",
+      "published_at": "2026-12-31T20:00:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "MIPI Alliance has established a new Die-to-Die Birds of a Feather (BoF) group to evaluate potential standardized interface solutions for multi-die semiconductor architectures. The initiative will investigate connectivity requirements not currently addressed by...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "76990f1ba052",
+      "title": "Embedded.com: Top 10 Products of 2026",
+      "url": "https://www.embedded.com/embedded-com-top-10-products-of-2026/",
+      "source": "Embedded.com",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "The top 10 products highlight AI's role in hardware and software development and the need to reduce development complexity in embedded systems. The post Embedded.com: Top 10 Products of 2026 appeared first on Embedded .",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "b0492250be1b",
+      "title": "SK Hynix Starts Mass Production of 8-High HBM4E Memory",
+      "url": "https://www.embedded.com/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory/",
+      "source": "Embedded.com",
+      "published_at": "2026-12-30T20:00:00+00:00",
+      "category_id": "motor-controls",
+      "summary": "SK hynix has completed development of its next-generation HBM4E memory and begun mass production, initially focusing on the 8-High configuration with a 32-GB capacity. The company is aligning its production strategy with evolving customer requirements for high...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "a50e0bc751a5",
+      "title": "How AI Is Changing the Economics of Embedded Systems Development in 2027",
+      "url": "https://www.embedded.com/how-ai-is-changing-the-economics-of-embedded-systems-development-in-2027/",
+      "source": "Embedded.com",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Dojo Five explores the growing importance of code verification, embedded DevOps, and reusable platforms in reducing costs and accelerating time to market. The post How AI Is Changing the Economics of Embedded Systems Development in 2027 appeared first on Embed...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "b2042c14f6b7",
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-31T19:00:02+00:00",
+      "category_id": "automotive",
+      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice p...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "robotics",
+        "automotive",
+        "controls"
+      ]
+    },
+    {
+      "id": "162227bf2553",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-31T14:00:03+00:00",
+      "category_id": "automotive",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "robotics",
+        "automotive",
+        "controls"
+      ]
+    },
+    {
+      "id": "d02c76042aee",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-30T15:00:03+00:00",
+      "category_id": "motor-controls",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "robotics",
+        "automotive",
+        "controls"
+      ]
+    },
+    {
+      "id": "75fdc423bfc6",
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-30T13:51:35+00:00",
+      "category_id": "physical-ai",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-gr...",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "robotics",
+        "automotive",
+        "controls"
+      ]
+    },
+    {
+      "id": "f0db42c59d83",
+      "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+      "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T18:00:07+00:00",
+      "category_id": "motor-controls",
+      "summary": "With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot. Complete with simultaneous location …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "c3616975745e",
+      "title": "Paper Cup Holds a Tune",
+      "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T15:00:58+00:00",
+      "category_id": "automotive",
+      "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "71b230824b63",
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T12:00:01+00:00",
+      "category_id": "automotive",
+      "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "9ddc14cdc042",
+      "title": "The Morris Worm Source Code Surfaces",
+      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T09:00:12+00:00",
+      "category_id": "automotive",
+      "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "c9f86d96e3d0",
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T06:00:55+00:00",
+      "category_id": "automotive",
+      "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "6fe762604b89",
+      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+      "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T03:00:45+00:00",
+      "category_id": "automotive",
+      "summary": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "adb75bbdfec2",
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T00:00:21+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "50dd9c0c8210",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News - AI & Robotics",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "category_id": "automotive",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "physics-informed-ml",
+        "deep-learning"
+      ]
+    },
+    {
+      "id": "5489e903b28b",
+      "title": "Two Mercedes-Benz 300 SL Legends Head to Auction - Sports Car Digest",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWd4LU9kSGYtS0dOTWI5RVkxb0plU2RpZ3NvZ3ZWbUdLWjlFTHpLOVRBcXRPYUx4VFNRZlhJS1BzcDljWGFNWGV0dlJBaGhRZnh3dzFTak5SR1lrMzNpR3RmWjc3WjBob0pRcVhobURDRWdpRUVneDctQjBDeEVCX0NSWQ?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T18:16:39+00:00",
+      "category_id": "automotive",
+      "summary": "Two Mercedes-Benz 300 SL Legends Head to Auction Sports Car Digest",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "ccc1cff21a2a",
+      "title": "Kia, BMW, Toyota and Mercedes-Benz wrap up 2026 with more recalls - CBT News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8td2U3LUxPeHBQbmR6NGJzaTNhV0liYUpSRGIzN2ZONGtyRjJVSEdwYVFnT3A1eW43SHJ0OEZkZW5MclRoajZBcGlvR3I5TU1vbWQwLThYaDliUXBtWkpHLVlzSDMwV0k?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T10:45:42+00:00",
+      "category_id": "automotive",
+      "summary": "Kia, BMW, Toyota and Mercedes-Benz wrap up 2026 with more recalls CBT News",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "60924a8e11b3",
+      "title": "This Mercedes G-Wagen Is Getting a 450-HP Chevy V8, and That’s Only the Start - MotorBiscuit",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTJ2dTNka2lzUUx1RmdVSFBmUmMyYl95N1Mwalh5b0lxT1h6UjFNcDN0NkVHRTN0Z1VUclctN2xkSWY5QUpzZkhGcDU3T1dzRWdCWVlRYzE5NG1oWDVOMkI3MF9mZEdsRUlzcG5iSUZkZ0N6c3F1ZlRxVXlKWEtuSklLNmNodzdrTzNfZEtDZlZ1MlNaNzRnTW1ielZVMW9ucS1FMVI3bWs?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T13:20:21+00:00",
+      "category_id": "motor-controls",
+      "summary": "This Mercedes G-Wagen Is Getting a 450-HP Chevy V8, and That’s Only the Start MotorBiscuit",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "8d61fd117a89",
+      "title": "Mercedes-Benz Reportedly Dismantles Chinese Li Auto L9 And Aito M9 SUVs To Study Their Technology - AUTOJOSH",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wNEVYTmU2RTVEWjRoZmNGV2RwbGZGN0xKWGhuNjNOTWNFY3lqSVZoNDE1WkN0RGdDcGl5SnNEcWhhR2ZQUUs2VjctclJGRW1kRjNmLWZzdThVY2RwYmRYYkx6MjJJcmdrR1lYLUJ6VUtYVmYzcVNzRnp3?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T19:33:04+00:00",
+      "category_id": "automotive",
+      "summary": "Mercedes-Benz Reportedly Dismantles Chinese Li Auto L9 And Aito M9 SUVs To Study Their Technology AUTOJOSH",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "5954d6e1b2d1",
+      "title": "All-New C192 Mercedes-AMG GT Black Series Ultra-Performance Car Gets Previewed in Fresh Renderings - autoevolution",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDRjWnNHSlV2WTk2cm9JS1JuSEVndnJjQkx4QzZScFltLXViZXhiUEwyd3puUmtIMW1nNTJtcWpIeHlzcGppaWNuXzkxVERVYWRwcDBIdEdmOEgxVFJQemVSb2Vnd1lEcGUxM2k5SnRNM3VUN1NTMm0zQkFIQW1odjhaWDltN1NVZGptSDE5TWlyRk1oNUNJTEpvQ012YW1ING1rYzljWEdzcmt6U2tWeGZtR0RhcUtGOUdvVFRFN0xnZVd0dmNJSy1RQkU0TUJMcWEtazYxVndLUmwwbmc?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T11:31:42+00:00",
+      "category_id": "automotive",
+      "summary": "All-New C192 Mercedes-AMG GT Black Series Ultra-Performance Car Gets Previewed in Fresh Renderings autoevolution",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "db98fe7b7375",
+      "title": "BMW, Toyota And Mercedes-Benz Recall Over 900,000 Vehicles In China Over Safety Defects - Arise News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjhTRUlRcWtkMVVSa29sUFM5TmlpOWgyQlk1R3RVRkhFZ01ldVhXblIyM0RGOG5zNVhlYjIxMUEzV3R2ejVPOTZXZ0lKS2MtUHZEdnhUT1ExYV8zQ01vU3RiQ0x5eE5iYnNvdnZmWDJ6cGd6cGl0TE9vSUZiSGRCS2xoekhELWdnLTlGZWtHejZicEE0NktVV296aElfR3FnQUhjSWdVbmVmR2s?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T17:17:45+00:00",
+      "category_id": "automotive",
+      "summary": "BMW, Toyota And Mercedes-Benz Recall Over 900,000 Vehicles In China Over Safety Defects Arise News",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "a07c67eb251d",
+      "title": "CES 2027 Preview: Electric BMW M3, Autonomous Driving and the Future of Mobility - GTspirit",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWx2MnlqRDhtY1pENjRha0M1cDJzdjhZV0JfVDFqdzRSbzdob0V5cnNOaTJCRzQyUFI5c0pyNlh0U2FlZlFnQ19nWTBxc2hmaHJpTXR5eXBnMXhrUUtyQ3dNdFgzYWMyM3VDa0FyT3UzWHlnTkI5WWhpRHU0U05EY0lkNTFqTzFUZFd4c1c2aDBmdmdGNlZtQlJsbGI3bnZnUGd4alRZYmVMTUtuNUtMQQ?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-30T16:38:51+00:00",
+      "category_id": "automotive",
+      "summary": "CES 2027 Preview: Electric BMW M3, Autonomous Driving and the Future of Mobility GTspirit",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "698a6cc41c35",
+      "title": "Hybrid update for Mercedes' car name - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFk2ZC02QjQxbC1NTk1hTlVsOU1OYlM3RkNibjh2NGVuVEtTY0k0WnhJZ0ktUTVNdVp0djBpcF9qRG1Fd0xSdU90cWpFcmxtZnBtang3WFczSDdHOVFkQTF5OV9YRnVBNmJmNUl0aWZKNUpOem1aTDJnRnRMSzBwcXJDaVByQWN1QzgwbzEtZVdhMzJjaHFWWWVpSGU4S2R2c1p6Mmd5OA?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-30T09:04:13+00:00",
+      "category_id": "automotive",
+      "summary": "Hybrid update for Mercedes' car name Formula 1",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "88fea9e5fd40",
+      "title": "Coforge Expands CXNova With Hyperspecialized AI Agents to Accelerate Digital Experience Design - CXOToday.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS21SQjdyM3lObDdYblVZbFpRRWJ2SUZJbE1yN1kwbldvRmdqWFBkTTZLRDJ6blZ3Ynd2YXVheW9aeWhPRjV0bVRBM3FHd0dzdlpsVmNhb3V3blA3VTAwRVVUWTVsMUdfRm9wbElWSWJDZFU4X2x6TzUwdnNydFE4RUFtSl82MjdKLWVTMmlIaWNDOXQxOEJEZDBlMjNlN1BXQ2l4cWI0NzZUdl9BVjJhRldnSjUwZlByVFU3Q0s0SnRLdFR1ZUhHdHRXSQ?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-30T12:23:29+00:00",
+      "category_id": "automotive",
+      "summary": "Coforge Expands CXNova With Hyperspecialized AI Agents to Accelerate Digital Experience Design CXOToday.com",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "200664c490e6",
+      "title": "Rare Mercedes-Benz 540 K Cabriolet A Could Command $2.6 Million at Auction - Sports Car Digest",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGFBazZWMEN1SXlxM1N4WlhjQUE0VXA5ZVAwUmdUNTB2VjRoVE5iU0ViZXdBeTdfR1JRNjdVbjJ1eXdNVGk3T1JfQjdkWVVBamx2d3V6TnNlZ2V0TGxPNldfckFLN2xtNl82Tk9scWhPeE96M0UzM3NHZmVBd1NUaG9EVjFsQllyMDEtUjhvcUJLdnlmSGlJTUMwUXJCeTM4ZEVaeQ?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T15:25:47+00:00",
+      "category_id": "automotive",
+      "summary": "Rare Mercedes-Benz 540 K Cabriolet A Could Command $2.6 Million at Auction Sports Car Digest",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "a7e85fc88947",
+      "title": "2027 Mercedes-Benz GLS vs Land Rover Range Rover Sport: Luxury SUV Showdown - Yahoo Autos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUERpeWRoOWwyclFnblRydHZrU25oSVJmZlNwbE9aWS0ySlk1SmY4eVFEWC0zR2NFS2Z4RjlHRkYybXAzQVdEbnd1VTZDekgyckhQZUJua01TZjItTERMdG5QcWRkTkhzZ0FIeE5DX0RZakFjZk44cVdjWVFMZ3FZaFNCXzRzYlRGZmZHMEtQanpDSGs3a2kxUFUyRENya2M?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T01:45:00+00:00",
+      "category_id": "automotive",
+      "summary": "2027 Mercedes-Benz GLS vs Land Rover Range Rover Sport: Luxury SUV Showdown Yahoo Autos",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "3085e7992bbf",
+      "title": "Mercedes-Benz W211 E-Class Turns 25: Reflecting on a 1.5-Million-Unit Modern Classic - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUp6Y3VodndCYUMwazFwWWcyalpBX0ZyNkRNNENCcmZWSnJEaVZ5WmlrQ2lJNDk2T1NVbEw4OFc1Y0laU21BQUpaSUFqYi1fbGVKWXZFVHcxRTdzNDIyVkNOSHVKSWxNVEVqOC1DMWVZLW5QX01oT0FGbDhmclhreVVIbEZJQzZIZjBQRFl6VVhlU0pYOGZRLUdaSmxXTWpfdk5UOEItR2JxSEMxS2NWdUYzMzZMWlk?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T03:14:09+00:00",
+      "category_id": "automotive",
+      "summary": "Mercedes-Benz W211 E-Class Turns 25: Reflecting on a 1.5-Million-Unit Modern Classic Newswav",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "f0b01cc437a0",
+      "title": "From Facelifted Mercedes-Benz S-Class To Ferrari Luce, Here Are 11 Of The Finest Car Reveals In 2026 (PHOTOS) - AUTOJOSH",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWJDVW5Db0NrdG1Kb1RGM2JmVXc1eU85UFBlMVVBOUhkOE40djFGaDd1YURDNlZEbTB0d0ttWnlWZ1VrS3RFeDZrMjk1QU1MQ181TmxwUFBZWUpUZEpKZWNwc3FUZVg3LXhSVmJZcVVOSUFTblg0Nm1SR3RLVFlTWG9n?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-31T16:31:18+00:00",
+      "category_id": "automotive",
+      "summary": "From Facelifted Mercedes-Benz S-Class To Ferrari Luce, Here Are 11 Of The Finest Car Reveals In 2026 (PHOTOS) AUTOJOSH",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "ad27c0939f52",
+      "title": "2027 Mercedes-Benz GLE-Coupe vs 2027 Lexus TX 500h - driving.ca",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkg5YmdSSFJSOUU3dWlQR2tzRm9vd3huS1d0eTVjQjd4dkUzVURsdVhpV3NmSTEwNXNpcTNDNnBrWFQ1V3Jabl93YWhscFlVV2cyR2hvb1ZrdTM0ZDJGXzhIWFp1UjMzY1FUTUNGVXVoZkc5SG9RTWRaRVdVdkNPTGVmTGIxU0hWTFpvV1JkWQ?oc=5",
+      "source": "Google News - Target Companies",
+      "published_at": "2026-12-30T23:00:49+00:00",
+      "category_id": "automotive",
+      "summary": "2027 Mercedes-Benz GLE-Coupe vs 2027 Lexus TX 500h driving.ca",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "company-news"
+      ]
+    },
+    {
+      "id": "ab6d462c9638",
+      "title": "Three key challenges, one systematic solution for permanent-magnet motor control | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnVSZlNUeXlfM2wwR0FoNGdPaHVhTC1kbnE4N3lQLU9uYWhrLTFzaDloSExxU2lCYnpsWDVtWE5weVlrbmVRYXI4MUFTeFNGNVpDSUNPSEVBWEdZS2hoTlVRdFVvX1drekJOd21NUmJQNDVUSlZNVUJYMzdkMDRLLXVtRl9XVnc3MDRLdmtxZzhaTTlHSVU0eG5HYVc5SXltVFVwdG1GRWtLMlh6NTN0cnlLY9IBswFBVV95cUxOVnVSZlNUeXlfM2wwR0FoNGdPaHVhTC1kbnE4N3lQLU9uYWhrLTFzaDloSExxU2lCYnpsWDVtWE5weVlrbmVRYXI4MUFTeFNGNVpDSUNPSEVBWEdZS2hoTlVRdFVvX1drekJOd21NUmJQNDVUSlZNVUJYMzdkMDRLLXVtRl9XVnc3MDRLdmtxZzhaTTlHSVU0eG5HYVc5SXltVFVwdG1GRWtLMlh6NTN0cnlLYw?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T13:45:00+00:00",
+      "category_id": "motor-controls",
+      "summary": "Three key challenges, one systematic solution for permanent-magnet motor control | Newswise Newswise",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "99087f0c64e4",
+      "title": "Counter-UAS systems contracted by U.S. Army - Military Embedded Systems",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmp1SElzX29mdVlMQkxGZllkY2JJN0ZheUNyOEI0dGJRUDZoaVJiTURCZGF6dkxpR2hORWYySmlkWENETkdpeDIxalJYcTYzWC1ocnFodDhNOTMwR2VyQmREaXBObEVqRkptZW1vUnNVT0JEUC0zWFU0RTVObDVuQUV6Nkh3UElPY2huRVV6T3RyZDRRaFE?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T16:09:28+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Counter-UAS systems contracted by U.S. Army Military Embedded Systems",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "0dcdc9adb037",
+      "title": "zspot: A Spotify Connect player based on the Zephyr RTOS - Adafruit",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVJRMFFSQ3U2Q1VPRlBrVWRFckczSFBadVd5RkNwYmpQRUw5aFByZlNxeXJjN1lqdzRWYXUtQjRTNlBSVk9fVW9SQVdpbWxKQmVMTndWOC1DaFYtazFSMmhCcVI0TzNabHhKNzdlaWhvRE91UWVSaG5Dem9WMVNVbmU5dS05VEw1SXBBa01pWFhZR05EUUc5WA?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-30T22:03:38+00:00",
+      "category_id": "embedded-systems",
+      "summary": "zspot: A Spotify Connect player based on the Zephyr RTOS Adafruit",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "5d97716ef36a",
+      "title": "Programming in Go on a Macintosh Plus on a website - Boing Boing",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE82TF9ZRVF1dlRGUE1VWFVEdlhvbHN6eHRSUFp0SmFzVE5BTTZFN1djZnpBZTlFT2l5cGVqX0pqR2pIUkZWbnVwaHhidzRCVnlJa0hScGx3NC1taV9uS3lpWFVJZENPRXhOY2RsdjVOdFdwNjlaV1FualdIcWdNRnFTcmFNeGpzcXlaYmQwN0k3VzjSAZgBQVVfeXFMTkNjVTB2ODVSYmVFV0dyYVpDWENrZ2g3MFNRVTBiSklVNFd2SkF2RC1YdjViVWE5Nld3Y2tFbDN5RUNUXzBtRmkyOFpZaFhkbGFaXzY1cUVBdWx4WnV1TFZJekZMY0drTW1kYjBJd1k0cFFoR0lkTktCRFJuRWxaXzlPR1NaVGFTUjZ4OGhXcU1ad0tRZG9BeHg?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T19:39:47+00:00",
+      "category_id": "automotive",
+      "summary": "Programming in Go on a Macintosh Plus on a website Boing Boing",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "abd52f3ab023",
+      "title": "US Air Force Seeks Quantum-Resistant Encryption Hardware - Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWmNYWkFkUmhXenJIQUo5R3I4dG1TeTZoR243ckhWMjRHVnk2TUlTS3R0dC1Xd3E3XzBaZ2cydGJ5YjF6X3lKbms4cl85Um51ZEFLcjhNUU4?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T13:00:11+00:00",
+      "category_id": "automotive",
+      "summary": "US Air Force Seeks Quantum-Resistant Encryption Hardware Israel Defense",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "314a24cf4cb9",
+      "title": "Auto-taxi drivers to protest at over 50 RTOs across Maharashtra on January 4; burn copies of the 'bike-taxi law' - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjhtcHVqcDlfQ3JUQ2M1d1FSaGxHdE9VWUNwUFdfZ3F4NG5lRk1MUGhiWFR4cFRsRkpXRUt4eHZrQTA3R2xFZGs2ZmxVRkViZmYzd3RWVkFFb1Z0MTdBNnpzRFZaVnpGU29mdkFFcGItMHFxdjZxR2JsSnFrMmJZcTNHeUJpejdmRmFDWDJLLVBhVEpZN1kxMlo4UHNTTnB2T3JhVlVEcEtVS21PVmFjdkthT0l0YjM4dnlGd1ZzTUs3RHRGZWp0ZGtjaXN3aGhJUFdRbl9BaXdUT0UwcDFnS2JEWURMX20yckVGRnZGX05RcDRMZHFCVmM1WXhqajlabjFraw?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T04:30:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Auto-taxi drivers to protest at over 50 RTOs across Maharashtra on January 4; burn copies of the 'bike-taxi law' ANI News",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "8a8075df4d34",
+      "title": "Kookmin University holds autonomous driving software competition with QNX - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWllTjc5blhfWVJUMXphYlZxdGJoTDRwc0pPZjZEcmVPb2VkanFkM2tRUmcxZmVXWjdQdG5ZQlJIYXk5azdscmNVWDd2NExQTWRnbk5Eb2Y3RzJEUFlvYlFJc3BBLTE5bXlGQlQxd1lFT1VoNFFyUXFmeW5vR0t2dVRQMHJSeHJEazJmeHBZbnFpV19hcFpubkVvV0JYUnFaN25wWGFpUFY3dDZWRDRmdHBSWl8yZnhSUWpBVkdtdlNIRmp1dDQ1TVdMRW96ZmlDTUHSAdIBQVVfeXFMTnlpZU43OW5YX1lSVDF6YWJWcXRiaEw0cHNKT2Y2RHJlT29lZGpxZDNrUVJnMWZlV1o3UHRuWUJSSGF5OWs3bHJjVVg3djRMUE1kZ25ORG9mN0cyRFBZb2JRSXNwQS0xOW15RkJUMXdZRU9VaDRRclFxZnlub0dLdnVUUDByUnhyRGsyZnhwWW5xaVdfYXBabm5Fb1dCWFJxWjducFhhaVBWN3Q2VkQ0ZnRwUlpfMmZ4UlFqQVZHbXZTSEZqdXQ0NU1XTEVvemZpQ01B?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T03:09:03+00:00",
+      "category_id": "automotive",
+      "summary": "Kookmin University holds autonomous driving software competition with QNX The Korea Times",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "fc9dd395bfe1",
+      "title": "Road safety: RTOs told to tighten checks | The Pioneer Bhubaneswar - newspaper - Magzter",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFhxRm96ekVpa1JKNVRCOUFyVkVwY2VMVnphREhZdUxzVDd2Z2hIRG5HRjJxaFhMZlNSUWFpcWdmY245N3dnamVmWlhQMF9aQ0NaN3pFNDFyV3M1ZkVsSjBMcW5GRm8zQWlKeFdFZlowcGhURVVBR3QteGFOU1dDWm1sdDlyOWNIbVFRcXUxTThFOE4zV2tHcmNUVlJJWHZpWTJLRTlVdFg?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T03:45:41+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Road safety: RTOs told to tighten checks | The Pioneer Bhubaneswar - newspaper Magzter",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "d63769c85fb9",
+      "title": "Lethbridge County man appointed to Order of Canada - Lethbridge News Now",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalAxTVBPME1oeUJGME1BZFFKT1VBcThycGhSZEk4d3Z4QVNfekIxN2lQRGZ3d1BFNm9sZ3R1S2hnNTYyOXdkLUZMZ2JmajFGSlU3c3M3dV8xX0p3aGxSdUFuMDJVZFc4OG01Y01sbUVESlNhWDlBWFh6YTlfV2NpdTB6TUlpd21YU0N2eS1NWmQwc1NPcFlR?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-31T16:04:18+00:00",
+      "category_id": "automotive",
+      "summary": "Lethbridge County man appointed to Order of Canada Lethbridge News Now",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "46db451afe64",
+      "title": "Odisha govt makes RTOs personally accountable for accident prevention, orders stricter checks - ET Auto",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNnkxM1A2ZUEwSC1NX1pvQzlZbGZTT251bFdnc3JNTXpUM29pWHpGQ1VnQXNoNG5SR2JPOEVtbDJ6TFpMdWdEX2Exa0N5M19LaVVERlFrcVBOOUNJNlBtcWNvdDFscDh0UUdEZ2FHMVBqWDRXUzVDaGlkRjhySDJvajVkanQtMnE4WXIxaE5EWDYzOGpZajBVdldvcTRRLTBCQVhDaFZCSU9ad01NU1Y5cHZ2aGlMUC1La3ZaZlRtOFYyYnZnWW5IVklUU1Y5NHpfalN1NEtHUDdvTGstWHgwTkh2R2REQm9fdW1rbHJ5ONIB9AFBVV95cUxOWVFZVTJOeEFpeU5ROWtkY0lNSm1ncnFIekJqU0pPVTVldDk1WlRSZFVYMjZfam9VQ2w3Z3Y2U195Yi1OdU9wQkRJcGpTZDJ3ejRsMzhQZ3ZOa2JvV0NVc2lUUlozcEZsTFlkbzlMdmVRTC1tODMxRWFJc3ZxSnk4SGN5ZmltV2pNTHZEc0Q5aHgteWd0T2hUaTNJQWs2NkU1UjJvMkxGQXZud21xb19MZUFmUFVaVWgtbE83R1RhM3dFYWdGOS1BQXN0VmxnQUV6RjVBUDZfLWR4NzBtNnNubnFnR1hMUlBDaUJHb1hrSFB0QnB6?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-30T23:18:00+00:00",
+      "category_id": "embedded-systems",
+      "summary": "Odisha govt makes RTOs personally accountable for accident prevention, orders stricter checks ET Auto",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "8fba68bc84fa",
+      "title": "Closed-Loop Model Predicts Motor Cortex Activity Across Movement Tasks - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTTJNU1NwdlRMMV9LcWMtSWNONEhHWG5fVk1oWEItblBicUtHY1M2S0ZsZnhySnFWUjBITGZyNHBwSF96XzA2WGduTEZhYWYyRWU4b19xbkgxM0lfZnhfWWI1ZmdoMFhMMTBOT0RoNXE4cFpGamp2bTVNeFVLWVVOTjRDOEkyRkxVTkVzWHFfZzVKN05ISHd5SlBkNA?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-30T15:32:40+00:00",
+      "category_id": "motor-controls",
+      "summary": "Closed-Loop Model Predicts Motor Cortex Activity Across Movement Tasks Bioengineer.org",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "e43b36dba9aa",
+      "title": "11 years post-stroke, a Jefferson Hills man pushes through a mobility plateau with new tech - Pittsburgh Post-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODYwNnVzajVSeDJTdENzdDh5alJkSy1yV2JLdndXd3NNQkFodDdRdjBXUEphYk1nMVBpWjE1Sm1QMXo4cmdkVzdISC05QzUwRVRJZ0pTNTRuX3hqcGY1Ty0zckx0Q3BqbC1MNzlNMVhLS3FvLXhBMWRrZ1NxX09XNjhUMjZKNnFKU29xYQ?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "category_id": "automotive",
+      "summary": "11 years post-stroke, a Jefferson Hills man pushes through a mobility plateau with new tech Pittsburgh Post-Gazette",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "f3fe7cdd22d3",
+      "title": "Rehabilitation Framework Addresses FND and Hypermobility Overlap - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnU5eDJ4aUh3S3VpVFRfbk5rY2RvWWdoNjFwNEZsYWJvbVBER0M3cS0tUjNIRHdSU1VxQldGb1BaX1VhcUpid3BqUlNia19lbllnRVhNWWlpSWFaM0EteTFzR2pDVjBRemk5NmdQeXdhZTJLaGZFdDJjSmRVRWU4aV9jbEYxUnpsa2FncmtXZGlleHc?oc=5",
+      "source": "Google News - Motor Controls & Embedded",
+      "published_at": "2026-12-30T18:55:35+00:00",
+      "category_id": "automotive",
+      "summary": "Rehabilitation Framework Addresses FND and Hypermobility Overlap Bioengineer.org",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "embedded-systems",
+        "motor-controls"
+      ]
+    },
+    {
+      "id": "26cd5f505210",
+      "title": "Nexdata Outlines Quality Control Process for Physical AI Training Data - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVBIMVdzbzdWTkNIcjNTZTRxUDRaWjRnVGlnRUhQZl9OREw3aklZVGwtVHR1TFVSc0hOYnBZV3BPdW1BbnBfOU90S3BnaWVZMno3Yml0LXlVaHV0azJkUF9OMmxkS2kxdzlsbXNtODlQWnROT1laZDk2OHBZcE44Zkt3ZElVUDFxeWxtaHZXczVGMkhCbFpTVVdJYTh0RTRUMmZGdEdDSGRLQQ?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T18:47:58+00:00",
+      "category_id": "physical-ai",
+      "summary": "Nexdata Outlines Quality Control Process for Physical AI Training Data The National Law Review",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "b20cf4890185",
+      "title": "[Video] Tina's Talk: Physical AI, the Automotive Industry's Next Frontier - Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWhaYTM4OXRtYUVHSzVJc3F5bkUtTTBWRllDRk1JdTg1bEJLa1NiaDdDeW54VUxodEhiOGdpWlpvRmV0YmNnRWNXQ0pRb0hOR3M5cVgzTnNVNFJ2SmhpU2ZWQXYtMHZVNFFYTk9pd0hoSlkzSGVLYThGT0FBOFhsYmp6ZGk1cFBMbHJ2ZkhoTVpSd2w3Mk56bmV6aEZleElxV2l2OS1NbnBmOHNKbC1fbFBkQmdhOVhzSGJFRjQ3VGF0NFo5cW5kNw?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "category_id": "physical-ai",
+      "summary": "[Video] Tina's Talk: Physical AI, the Automotive Industry's Next Frontier Gasgoo",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "4e4a25db53e8",
+      "title": "China Physical AI Roundup: AI² Robotics Unveils AlphaBrain 2.0, Plus Xiaomi, Alibaba and ByteDance - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE1LeF9mejNlOGhobUdjeVkxNEpvODZlVFJET25aWlJKUUltVS1kQ2Rjdi0waGJEdHlVNnFYZGlfN3hnUTgxQ3kxYlkzMmNLcDNRRnl0YVhfTUU0WGh2T3BTcGZBZzFmTDNScGxEaGF1MC1kX0VTMEpEeHFJeWNGY1Nkb3pTODhFeThVWTlweFFiZVQzX3dKZFlHU3paNTBHMEcyX1NZYjhUcXRLMVJQclVaeXhjNWlVeU5jSVlkUHVsSnlfSEdxaFM1RXBNeF9RYXUzLQ?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T12:17:10+00:00",
+      "category_id": "physical-ai",
+      "summary": "China Physical AI Roundup: AI² Robotics Unveils AlphaBrain 2.0, Plus Xiaomi, Alibaba and ByteDance AI Insider",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "770fbe0f6898",
+      "title": "How physical AI is transforming robotics across industries - Capgemini",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnpuaFdZM0ZMeXlEdTJEWFl0VmRZR3NaanZHWmJuZnZ6ejdaSVdhb2pLNTBEQ3l6WDZDdVFCekMzdU9nVHFFejlFcFRmQktOUGxvTFhsaFdBMnBhbkRlcU8wQkZDNE4xZDNQUlV0UmdwS1NEZXVzOXpUS2hxX1JaUmhTZjZtLXJWc05Z?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T07:22:56+00:00",
+      "category_id": "physical-ai",
+      "summary": "How physical AI is transforming robotics across industries Capgemini",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "615f78165844",
+      "title": "QNX plans five physical AI, robotics, and vehicle demos at CES 2027 - Inven Global",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZE9mVE1acldSRlZoTmVfX0hUdV9tWGVvTTJOZnl5bTg3MWpPSnpiRGhvRjFRa2xUZUdFZUJYTDVBdnR2T2R0YVV4bllFWkpGd29LTzdROTJleG5jYmIySFJvbDR1MmxyQ05OSFBIQ1M3YnVsUzBHUnlqMGJQVEJxSEoycVkwbVhRckdnVXJBMHI1VHNISzRSdDVjRGFDc2VDaHlEME1kbHlRMHBT?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T05:39:30+00:00",
+      "category_id": "physical-ai",
+      "summary": "QNX plans five physical AI, robotics, and vehicle demos at CES 2027 Inven Global",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "490d0715594a",
+      "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples - EU-Startups",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdXVyVTQ2RHg2bG1GQndMaVFDbzhQcXJzUU1YeTBwSHg0MFFtdXNPRmJORXNCMWlDNUZqdnRJSGtHWWU5RjF3SmNTOHQwLVZ4RlNCWHJjcTQ3Q2I2bURZUGhwaUwyNklnc3F6S0ZCOGJmNzlzVkNqdVJwLXNvZ2lxZWdaYmY1YWhaYmRna0xQd2JDVGlKSlJlenZZeFhza3VSRmREN1E2aFdFc2pDWUp1UHpGQWFHUjRFRU1iaw?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-30T16:25:54+00:00",
+      "category_id": "physical-ai",
+      "summary": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples EU-Startups",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "ffc35c40a783",
+      "title": "Metalenz Debuts New Perception Platform for Physical AI During CES 2027 - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamkxMVZqTVBhajJVYy1EaW5pWkVscUF1NEQ3VHAxdy12SS1hakx2OXNXczZnRG1HaG9mYXJWSEVLWm9JSWhsaG5UUE5iN1EzUHNJYUt4ampCY005OTRieHdoOVVMdzhaeXotZmh1TmN0VURiUUQ2cjhRSUR1azZsQnVCeFFSQ1VISUR6LXRUT3lfaUFwNEZxYWdhVHRldVM4MWVWcjRIRUZYZU9lMDlVLW9vRlpoNnlEcmdLLTlPbkRvcnRIdmVPb3R0ZG03bDR0aHpTWlF4N0JadEk?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T15:06:11+00:00",
+      "category_id": "physical-ai",
+      "summary": "Metalenz Debuts New Perception Platform for Physical AI During CES 2027 GlobeNewswire",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "564b45bde7c0",
+      "title": "Oxa launches world’s first machinery with Physical AI - Highways News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQThwTmx6T3VtWW1OTWNJVktpdTY3Z2RKWFJKeThtZHA5RDMxUm9ZRWRveWZJY0laNGVSdTFTTDVNRjl4NWZucll2S1RITUptUGYydWNZVmkyY2ZsbzlLbGFrbHR1cHRLeWU1bFQ2SjFfMFNlUmRvYXJFenlpM0ZEYkM1V0hOUQ?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-31T05:44:26+00:00",
+      "category_id": "physical-ai",
+      "summary": "Oxa launches world’s first machinery with Physical AI Highways News",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "f7b26d74e719",
+      "title": "Physical AI takes over CES 2027, and every robot needs a connection - Cubic3",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb3VudV9yMFZLVm9pcXIyaUcxUThTMjZ5c29qMlFibGtOcEE1eC0zTXhCblU0MS1BbW1PM3Y3dmFQNUt5UzRZLXlpXzJZTUd2MGdWMGJEQ0V5YXh4WWJVdzR4TTlIaWNMWThnZHdsMlIwNHJqdFZVeUhyZHd5X21RNURGM3Q2Mk90SVU2M1Z1UmFmVXBMQVBtdXV4bw?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-30T14:01:37+00:00",
+      "category_id": "physical-ai",
+      "summary": "Physical AI takes over CES 2027, and every robot needs a connection Cubic3",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    },
+    {
+      "id": "ad2ed7d31dfa",
+      "title": "Robbyant Closes RMB 6 Billion Series A to Scale Its Embodied AI Models - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVdJVWNac1JOQmkzRGs4YXBUcmUyZzI1NkJXLXYydWFTNXJ2aHRJVmJZalVpSDZfbHJna01sZGpDbGhvRU1GcGFtbEFNNTBXQVJJbjVHZjJyUEJhVE5wbnFsdFhSUjF6ZmlvRDg5ZXQ1RjI4MEF2d0VPOE50bnVDTFpadUxGQ3lFWHhpZU9GZkZKaEtZOXZtQ1UxNWxEYWFmWDV0N3BISXBDc0g0S0E?oc=5",
+      "source": "Google News - Physical & Edge AI",
+      "published_at": "2026-12-30T14:25:13+00:00",
+      "category_id": "physical-ai",
+      "summary": "Robbyant Closes RMB 6 Billion Series A to Scale Its Embodied AI Models Technology Org",
+      "relevance_score": 6,
+      "is_top_pick": false,
+      "tags": [
+        "physical-ai",
+        "edge-ai",
+        "physics-informed-ml"
+      ]
+    }
+  ]
+}
