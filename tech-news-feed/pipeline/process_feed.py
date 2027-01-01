@@ -97,6 +97,19 @@ EXCLUSION_KEYWORDS = (
     "autorickshaw",
     "hunger strike",
     "traffic jam",
+    "election",
+    "parliament",
+    "prime minister",
+    "chief minister",
+    "political party",
+    "sales figures",
+    "monthly sales",
+    "dealership",
+    "ex-showroom",
+    "price hike",
+    "facelift",
+    "test drive",
+    "car review",
 )
 
 
