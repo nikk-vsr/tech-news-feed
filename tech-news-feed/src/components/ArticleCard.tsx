@@ -1,4 +1,4 @@
-import { Bookmark, CheckCircle2, ExternalLink, Sparkles } from "lucide-react";
+import { Bookmark, CheckCircle2, ExternalLink, Sparkles, Trash2 } from "lucide-react";
 import { Article } from "../types";
 
 interface ArticleCardProps {
@@ -8,6 +8,7 @@ interface ArticleCardProps {
   isBookmarked: boolean;
   onToggleRead: (id: string) => void;
   onToggleBookmark: (article: Article) => void;
+  onDismiss: (id: string) => void;
   onOpenArticle: (id: string) => void;
 }
 
@@ -31,6 +32,7 @@ export function ArticleCard({
   isBookmarked,
   onToggleRead,
   onToggleBookmark,
+  onDismiss,
   onOpenArticle,
 }: ArticleCardProps) {
   return (
@@ -91,6 +93,16 @@ export function ArticleCard({
           >
             <Bookmark size={16} fill={isBookmarked ? "currentColor" : "none"} />
             <span>{isBookmarked ? "Saved" : "Save"}</span>
+          </button>
+
+          <button
+            type="button"
+            className="icon-btn danger"
+            onClick={() => onDismiss(article.id)}
+            title="Permanently remove from feed"
+          >
+            <Trash2 size={15} />
+            <span>Remove</span>
           </button>
         </div>
       </div>
