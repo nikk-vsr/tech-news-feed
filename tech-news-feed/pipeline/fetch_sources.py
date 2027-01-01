@@ -34,6 +34,7 @@ class RawArticle:
     source_name: str
     published_at: str
     raw_content: str
+    image_url: str | None = None
     default_category: str | None = None
     source_tags: list[str] = field(default_factory=list)
 
@@ -109,6 +110,20 @@ def fetch_rss_source(
         )
         raw_content = _clean_html(summary_html)[:2000]
 
+        image_url: str | None = None
+        media_thumbs = entry.get("media_thumbnail") or entry.get("media_content") or []
+        if media_thumbs and isinstance(media_thumbs, list):
+            image_url = media_thumbs[0].get("url")
+        if not image_url:
+            for enc in entry.get("enclosures", []):
+                if str(enc.get("type", "")).startswith("image/"):
+                    image_url = enc.get("href") or enc.get("url")
+                    break
+        if not image_url and summary_html:
+            img_tag = BeautifulSoup(summary_html, "html.parser").find("img")
+            if img_tag and img_tag.get("src"):
+                image_url = urljoin(link, str(img_tag["src"]))
+
         articles.append(
             RawArticle(
                 title=title,
@@ -116,6 +131,7 @@ def fetch_rss_source(
                 source_name=name,
                 published_at=(pub_dt or datetime.now(timezone.utc)).isoformat(),
                 raw_content=raw_content,
+                image_url=image_url,
                 default_category=source.get("default_category"),
                 source_tags=list(source.get("tags", [])),
             )
@@ -206,6 +222,15 @@ def fetch_html_source(
             else None
         )
         pub_dt = _parse_datetime(pub_raw) or datetime.now(timezone.utc)
+        og_image = (
+            art_soup.find("meta", property="og:image")
+            or art_soup.find("meta", attrs={"name": "twitter:image"})
+        )
+        image_url = (
+            urljoin(article_url, str(og_image.get("content")))
+            if og_image and og_image.get("content")
+            else None
+        )
         body = _extract_article_body(art_resp.text)
 
         articles.append(
@@ -215,6 +240,7 @@ def fetch_html_source(
                 source_name=name,
                 published_at=pub_dt.isoformat(),
                 raw_content=body,
+                image_url=image_url,
                 default_category=source.get("default_category"),
                 source_tags=list(source.get("tags", [])),
             )
