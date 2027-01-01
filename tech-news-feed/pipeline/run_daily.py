@@ -21,6 +21,7 @@ logger = logging.getLogger("run_daily")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT_DIR / "config" / "sources.yaml"
+FEEDBACK_PATH = ROOT_DIR / "config" / "feedback.json"
 DATA_DIR = ROOT_DIR / "public" / "data"
 
 
@@ -75,7 +76,7 @@ def main() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
     raw_articles = fetch_all_sources(config)
-    curated_articles = process_articles(raw_articles, config)
+    curated_articles = process_articles(raw_articles, config, feedback_path=FEEDBACK_PATH)
 
     daily_payload = {
         "date": today_str,
