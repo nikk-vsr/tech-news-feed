@@ -27,6 +27,8 @@ export interface Article {
   category_id: string;
   summary: string;
   relevance_score: number;
+  personalized_score?: number;
+  recommend_reason?: string;
   is_top_pick: boolean;
   tags: string[];
 }
