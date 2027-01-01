@@ -91,6 +91,12 @@ EXCLUSION_KEYWORDS = (
     "q4 results",
     "dividend",
     "market cap",
+    "protest",
+    "bike taxi",
+    "auto rickshaw",
+    "autorickshaw",
+    "hunger strike",
+    "traffic jam",
 )
 
 
