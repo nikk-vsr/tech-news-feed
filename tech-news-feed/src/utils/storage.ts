@@ -2,6 +2,7 @@ import { Article } from "../types";
 
 const READ_KEY = "tnf_read_ids_v1";
 const BOOKMARKS_KEY = "tnf_bookmarks_v1";
+const DISMISSED_KEY = "tnf_dismissed_ids_v1";
 const THEME_KEY = "tnf_theme_v1";
 
 export function loadReadIds(): Set<string> {
@@ -33,6 +34,23 @@ export function loadBookmarks(): Record<string, Article> {
 export function saveBookmarks(bookmarks: Record<string, Article>): void {
   try {
     localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(bookmarks));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function loadDismissedIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(DISMISSED_KEY);
+    return raw ? new Set(JSON.parse(raw) as string[]) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+export function saveDismissedIds(ids: Set<string>): void {
+  try {
+    localStorage.setItem(DISMISSED_KEY, JSON.stringify([...ids]));
   } catch {
     // Ignore storage quota errors
   }
