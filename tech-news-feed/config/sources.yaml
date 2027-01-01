@@ -10,12 +10,14 @@ exclusions:
   - "Stock price movements, share buybacks, quarterly earnings calls, dividends, and analyst ratings"
   - "Routine corporate HR announcements, executive appointments, awards, and generic marketing PR"
   - "Purely financial, legal, or M&A news with no technical or product engineering substance"
-  - "Civic protests, strikes, ride-hailing/bike-taxi/auto-rickshaw disputes, traffic incidents, crime, politics, or general consumer transport policy unrelated to engineering"
+  - "Civic protests, strikes, ride-hailing/bike-taxi/auto-rickshaw disputes, traffic incidents, crime, or general consumer transport policy"
+  - "Political news: elections, parliament, ministers, government bills, party politics, or geopolitical commentary"
+  - "Generic vehicle OEM consumer/commercial news: car sales figures, dealership openings, showroom pricing, discounts, facelifts, consumer car reviews, or test drives with no engineering/software substance"
 
 categories:
   - id: "automotive"
     name: "Automotive"
-    description: "EVs, SDVs (Software-Defined Vehicles), ADAS, autonomous driving, automotive electronics, and OEM announcements."
+    description: "Automotive engineering only: SDVs (Software-Defined Vehicles), ADAS, autonomous driving, E/E architecture, automotive electronics, and EV powertrain tech (no car sales, pricing, or consumer reviews)."
   - id: "motor-controls"
     name: "Motor Controls"
     description: "BLDC, PMSM, FOC, inverters, power electronics, actuators, and electric powertrain control."
@@ -110,7 +112,7 @@ sources:
   # --- Google News RSS Queries (Backup for JS-heavy sites & broad coverage) ---
   - name: "Google News - Target Companies"
     type: "google_news"
-    query: '("KPIT" OR "Tata Elxsi" OR "Coforge" OR "Mercedes-Benz") (automotive OR SDV OR AI OR engineering OR software) -stock -earnings -share'
+    query: '("KPIT" OR "Tata Elxsi" OR "Coforge" OR "Mercedes-Benz") (automotive OR SDV OR AI OR engineering OR software) -stock -earnings -share -sales -dealership -election -minister -protest'
     tags: ["company-news"]
 
   - name: "Google News - Motor Controls & Embedded"
