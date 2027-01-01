@@ -3,6 +3,7 @@ import { Article } from "../types";
 const READ_KEY = "tnf_read_ids_v1";
 const BOOKMARKS_KEY = "tnf_bookmarks_v1";
 const DISMISSED_KEY = "tnf_dismissed_ids_v1";
+const LIKED_KEY = "tnf_liked_ids_v1";
 const THEME_KEY = "tnf_theme_v1";
 
 export function loadReadIds(): Set<string> {
@@ -53,6 +54,47 @@ export function saveDismissedIds(ids: Set<string>): void {
     localStorage.setItem(DISMISSED_KEY, JSON.stringify([...ids]));
   } catch {
     // Ignore storage quota errors
+  }
+}
+
+export function loadLikedIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(LIKED_KEY);
+    return raw ? new Set(JSON.parse(raw) as string[]) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+export function saveLikedIds(ids: Set<string>): void {
+  try {
+    localStorage.setItem(LIKED_KEY, JSON.stringify([...ids]));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export async function sendFeedback(
+  action: "like" | "unlike" | "dislike",
+  article: Article
+): Promise<void> {
+  try {
+    await fetch("/api/feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action,
+        article: {
+          id: article.id,
+          title: article.title,
+          source: article.source,
+          category_id: article.category_id,
+          tags: article.tags,
+        },
+      }),
+    });
+  } catch {
+    // Ignore network errors when running locally without /api/feedback
   }
 }
 
