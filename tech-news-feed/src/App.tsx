@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { Calendar, EyeOff, Moon, Rss, Search, Sun } from "lucide-react";
+import { Calendar, EyeOff, Menu, Moon, Rss, Search, Sun, X } from "lucide-react";
 import { ArticleCard } from "./components/ArticleCard";
-import { CategoryTabs } from "./components/CategoryTabs";
+import { DOMAIN_GROUPS, Sidebar } from "./components/Sidebar";
 import { Article, DailyFeed, FeedManifest } from "./types";
 import {
   loadBookmarks,
@@ -20,8 +20,10 @@ export function App() {
   const [error, setError] = useState<string | null>(null);
 
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [selectedSource, setSelectedSource] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [hideRead, setHideRead] = useState<boolean>(false);
+  const [mobileNavOpen, setMobileNavOpen] = useState<boolean>(false);
 
   const [readIds, setReadIds] = useState<Set<string>>(() => loadReadIds());
   const [bookmarks, setBookmarks] = useState<Record<string, Article>>(() => loadBookmarks());
@@ -68,6 +70,7 @@ export function App() {
         const data: DailyFeed = await res.json();
         if (!cancelled) {
           setFeed(data);
+          setSelectedSource(null);
         }
       } catch (err) {
         if (!cancelled) {
@@ -91,6 +94,14 @@ export function App() {
     return map;
   }, [manifest]);
 
+  const domainGroupMap = useMemo(() => {
+    const map = new Map<string, { label: string; ids: Set<string> }>();
+    for (const g of DOMAIN_GROUPS) {
+      map.set(g.id, { label: g.label, ids: new Set(g.categoryIds) });
+    }
+    return map;
+  }, []);
+
   const dailyArticles = feed?.articles ?? [];
 
   const countsByCategory = useMemo(() => {
@@ -99,6 +110,14 @@ export function App() {
       counts[art.category_id] = (counts[art.category_id] ?? 0) + 1;
     }
     return counts;
+  }, [dailyArticles]);
+
+  const countsBySource = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const art of dailyArticles) {
+      counts[art.source] = (counts[art.source] ?? 0) + 1;
+    }
+    return Object.entries(counts).sort((a, b) => b[1] - a[1]);
   }, [dailyArticles]);
 
   const topPickCount = useMemo(
@@ -111,9 +130,12 @@ export function App() {
   const filteredArticles = useMemo(() => {
     const base = selectedCategory === "bookmarks" ? bookmarkList : dailyArticles;
     const query = searchQuery.trim().toLowerCase();
+    const domainGroup = domainGroupMap.get(selectedCategory);
 
     return base.filter((art) => {
-      if (
+      if (domainGroup) {
+        if (!domainGroup.ids.has(art.category_id)) return false;
+      } else if (
         selectedCategory !== "all" &&
         selectedCategory !== "top-picks" &&
         selectedCategory !== "bookmarks" &&
@@ -122,6 +144,9 @@ export function App() {
         return false;
       }
       if (selectedCategory === "top-picks" && !art.is_top_pick) {
+        return false;
+      }
+      if (selectedSource && art.source !== selectedSource) {
         return false;
       }
       if (hideRead && selectedCategory !== "bookmarks" && readIds.has(art.id)) {
@@ -133,7 +158,25 @@ export function App() {
       }
       return true;
     });
-  }, [bookmarkList, dailyArticles, hideRead, readIds, searchQuery, selectedCategory]);
+  }, [
+    bookmarkList,
+    dailyArticles,
+    domainGroupMap,
+    hideRead,
+    readIds,
+    searchQuery,
+    selectedCategory,
+    selectedSource,
+  ]);
+
+  const activeCategoryLabel = useMemo(() => {
+    if (selectedCategory === "all") return "All Articles";
+    if (selectedCategory === "top-picks") return "Top Picks";
+    if (selectedCategory === "bookmarks") return "Saved Articles";
+    const group = domainGroupMap.get(selectedCategory);
+    if (group) return group.label;
+    return categoryNameMap[selectedCategory] ?? selectedCategory;
+  }, [categoryNameMap, domainGroupMap, selectedCategory]);
 
   function handleToggleRead(id: string) {
     setReadIds((prev) => {
@@ -169,6 +212,14 @@ export function App() {
     <div className="app-shell">
       <header className="top-header">
         <div className="header-brand">
+          <button
+            type="button"
+            className="control-btn icon-only mobile-menu-btn"
+            onClick={() => setMobileNavOpen(true)}
+            aria-label="Open categories menu"
+          >
+            <Menu size={18} />
+          </button>
           <div className="brand-icon">
             <Rss size={20} />
           </div>
@@ -231,43 +282,90 @@ export function App() {
         </div>
       </header>
 
-      <main className="main-content">
+      <div className="workspace-layout">
         {manifest && (
-          <CategoryTabs
+          <Sidebar
             categories={manifest.categories}
             selectedCategory={selectedCategory}
+            selectedSource={selectedSource}
             countsByCategory={countsByCategory}
+            countsBySource={countsBySource}
             totalCount={dailyArticles.length}
             topPickCount={topPickCount}
             bookmarkCount={bookmarkList.length}
-            onSelect={setSelectedCategory}
+            isOpenMobile={mobileNavOpen}
+            onCloseMobile={() => setMobileNavOpen(false)}
+            onSelectCategory={setSelectedCategory}
+            onSelectSource={setSelectedSource}
           />
         )}
 
-        {error && <div className="status-banner error">{error}</div>}
-        {loading && <div className="status-banner">Loading daily feed...</div>}
-
-        {!loading && !error && filteredArticles.length === 0 && (
-          <div className="empty-state">
-            <p>No articles match your current filter.</p>
+        <main className="main-content">
+          <div className="active-bar">
+            <div className="active-bar-left">
+              <h2 className="active-title">{activeCategoryLabel}</h2>
+              <span className="active-count">{filteredArticles.length} articles</span>
+              {selectedSource && (
+                <button
+                  type="button"
+                  className="filter-chip"
+                  onClick={() => setSelectedSource(null)}
+                  title="Clear source filter"
+                >
+                  Source: {selectedSource} <X size={12} />
+                </button>
+              )}
+              {searchQuery.trim() && (
+                <button
+                  type="button"
+                  className="filter-chip"
+                  onClick={() => setSearchQuery("")}
+                  title="Clear search"
+                >
+                  Search: &ldquo;{searchQuery.trim()}&rdquo; <X size={12} />
+                </button>
+              )}
+            </div>
           </div>
-        )}
 
-        <section className="feed-grid">
-          {filteredArticles.map((article) => (
-            <ArticleCard
-              key={article.id}
-              article={article}
-              categoryName={categoryNameMap[article.category_id] ?? article.category_id}
-              isRead={readIds.has(article.id)}
-              isBookmarked={Boolean(bookmarks[article.id])}
-              onToggleRead={handleToggleRead}
-              onToggleBookmark={handleToggleBookmark}
-              onOpenArticle={handleOpenArticle}
-            />
-          ))}
-        </section>
-      </main>
+          {error && <div className="status-banner error">{error}</div>}
+          {loading && <div className="status-banner">Loading daily feed...</div>}
+
+          {!loading && !error && filteredArticles.length === 0 && (
+            <div className="empty-state">
+              <p>No articles match your current filter.</p>
+              {(selectedCategory !== "all" || selectedSource || searchQuery) && (
+                <button
+                  type="button"
+                  className="control-btn"
+                  onClick={() => {
+                    setSelectedCategory("all");
+                    setSelectedSource(null);
+                    setSearchQuery("");
+                  }}
+                >
+                  Reset all filters
+                </button>
+              )}
+            </div>
+          )}
+
+          <section className="feed-grid">
+            {filteredArticles.map((article) => (
+              <ArticleCard
+                key={article.id}
+                article={article}
+                categoryName={categoryNameMap[article.category_id] ?? article.category_id}
+                isRead={readIds.has(article.id)}
+                isBookmarked={Boolean(bookmarks[article.id])}
+                onToggleRead={handleToggleRead}
+                onToggleBookmark={handleToggleBookmark}
+                onOpenArticle={handleOpenArticle}
+              />
+            ))}
+          </section>
+        </main>
+      </div>
     </div>
   );
 }
