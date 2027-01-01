@@ -10,6 +10,7 @@ exclusions:
   - "Stock price movements, share buybacks, quarterly earnings calls, dividends, and analyst ratings"
   - "Routine corporate HR announcements, executive appointments, awards, and generic marketing PR"
   - "Purely financial, legal, or M&A news with no technical or product engineering substance"
+  - "Civic protests, strikes, ride-hailing/bike-taxi/auto-rickshaw disputes, traffic incidents, crime, politics, or general consumer transport policy unrelated to engineering"
 
 categories:
   - id: "automotive"
