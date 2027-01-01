@@ -1,4 +1,4 @@
-import { Bookmark, CheckCircle2, ExternalLink, Sparkles, Trash2 } from "lucide-react";
+import { Bookmark, CheckCircle2, ExternalLink, Sparkles, ThumbsUp, Trash2 } from "lucide-react";
 import { Article } from "../types";
 
 interface ArticleCardProps {
@@ -6,9 +6,11 @@ interface ArticleCardProps {
   categoryName: string;
   isRead: boolean;
   isBookmarked: boolean;
+  isLiked: boolean;
   onToggleRead: (id: string) => void;
   onToggleBookmark: (article: Article) => void;
-  onDismiss: (id: string) => void;
+  onToggleLike: (article: Article) => void;
+  onDismiss: (article: Article) => void;
   onOpenArticle: (id: string) => void;
 }
 
@@ -30,11 +32,14 @@ export function ArticleCard({
   categoryName,
   isRead,
   isBookmarked,
+  isLiked,
   onToggleRead,
   onToggleBookmark,
+  onToggleLike,
   onDismiss,
   onOpenArticle,
 }: ArticleCardProps) {
+  const displayScore = article.personalized_score ?? article.relevance_score;
   return (
     <article className={`article-card ${isRead ? "is-read" : ""} ${article.is_top_pick ? "is-top-pick" : ""}`}>
       <div className="card-meta">
@@ -65,6 +70,14 @@ export function ArticleCard({
 
       <p className="card-summary">{article.summary}</p>
 
+      {article.recommend_reason && (
+        <div className="recommend-reason">
+          <Sparkles size={12} />
+          <span>{article.recommend_reason}</span>
+          <span className="score-pill">{displayScore.toFixed(1)}</span>
+        </div>
+      )}
+
       <div className="card-footer">
         <div className="tags-row">
           {article.tags.map((tag) => (
@@ -75,6 +88,16 @@ export function ArticleCard({
         </div>
 
         <div className="actions-row">
+          <button
+            type="button"
+            className={`icon-btn ${isLiked ? "active-like" : ""}`}
+            onClick={() => onToggleLike(article)}
+            title={isLiked ? "Remove like" : "Like (boost similar topics)"}
+          >
+            <ThumbsUp size={15} fill={isLiked ? "currentColor" : "none"} />
+            <span>{isLiked ? "Liked" : "Like"}</span>
+          </button>
+
           <button
             type="button"
             className={`icon-btn ${isRead ? "active" : ""}`}
@@ -98,8 +121,8 @@ export function ArticleCard({
           <button
             type="button"
             className="icon-btn danger"
-            onClick={() => onDismiss(article.id)}
-            title="Permanently remove from feed"
+            onClick={() => onDismiss(article)}
+            title="Dislike & permanently remove from feed"
           >
             <Trash2 size={15} />
             <span>Remove</span>
