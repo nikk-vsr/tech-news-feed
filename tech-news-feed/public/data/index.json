@@ -1,12 +1,12 @@
 {
-  "latest_date": "2027-01-01",
-  "updated_at": "2026-12-31T20:39:33.260621+00:00",
+  "latest_date": "2027-01-02",
+  "updated_at": "2027-01-01T20:58:51.287004+00:00",
   "timezone": "Asia/Kolkata",
   "categories": [
     {
       "id": "automotive",
       "name": "Automotive",
-      "description": "EVs, SDVs (Software-Defined Vehicles), ADAS, autonomous driving, automotive electronics, and OEM announcements."
+      "description": "Automotive engineering only: SDVs (Software-Defined Vehicles), ADAS, autonomous driving, E/E architecture, automotive electronics, and EV powertrain tech (no car sales, pricing, or consumer reviews)."
     },
     {
       "id": "motor-controls",
@@ -51,6 +51,10 @@
   ],
   "dates": [
     {
+      "date": "2027-01-02",
+      "article_count": 56
+    },
+    {
       "date": "2027-01-01",
       "article_count": 64
     },
@@ -91,5 +95,5 @@
       "article_count": 2
     }
   ],
-  "latest_count": 64
+  "latest_count": 56
 }
