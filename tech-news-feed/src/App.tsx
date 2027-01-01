@@ -5,9 +5,11 @@ import { DOMAIN_GROUPS, Sidebar } from "./components/Sidebar";
 import { Article, DailyFeed, FeedManifest } from "./types";
 import {
   loadBookmarks,
+  loadDismissedIds,
   loadReadIds,
   loadTheme,
   saveBookmarks,
+  saveDismissedIds,
   saveReadIds,
   saveTheme,
 } from "./utils/storage";
@@ -27,6 +29,7 @@ export function App() {
 
   const [readIds, setReadIds] = useState<Set<string>>(() => loadReadIds());
   const [bookmarks, setBookmarks] = useState<Record<string, Article>>(() => loadBookmarks());
+  const [dismissedIds, setDismissedIds] = useState<Set<string>>(() => loadDismissedIds());
   const [theme, setTheme] = useState<"dark" | "light">(() => loadTheme());
 
   useEffect(() => {
@@ -102,7 +105,10 @@ export function App() {
     return map;
   }, []);
 
-  const dailyArticles = feed?.articles ?? [];
+  const dailyArticles = useMemo(
+    () => (feed?.articles ?? []).filter((a) => !dismissedIds.has(a.id)),
+    [dismissedIds, feed]
+  );
 
   const countsByCategory = useMemo(() => {
     const counts: Record<string, number> = {};
@@ -206,6 +212,21 @@ export function App() {
       saveBookmarks(next);
       return next;
     });
+  }
+
+  function handleDismiss(id: string) {
+    setDismissedIds((prev) => {
+      const next = new Set(prev);
+      next.add(id);
+      saveDismissedIds(next);
+      return next;
+    });
+  }
+
+  function handleRestoreDismissed() {
+    const empty = new Set<string>();
+    setDismissedIds(empty);
+    saveDismissedIds(empty);
   }
 
   return (
@@ -326,6 +347,16 @@ export function App() {
                 </button>
               )}
             </div>
+            {dismissedIds.size > 0 && (
+              <button
+                type="button"
+                className="clear-link"
+                onClick={handleRestoreDismissed}
+                title="Restore all permanently removed articles"
+              >
+                {dismissedIds.size} removed &middot; Restore
+              </button>
+            )}
           </div>
 
           {error && <div className="status-banner error">{error}</div>}
@@ -360,6 +391,7 @@ export function App() {
                 isBookmarked={Boolean(bookmarks[article.id])}
                 onToggleRead={handleToggleRead}
                 onToggleBookmark={handleToggleBookmark}
+                onDismiss={handleDismiss}
                 onOpenArticle={handleOpenArticle}
               />
             ))}
