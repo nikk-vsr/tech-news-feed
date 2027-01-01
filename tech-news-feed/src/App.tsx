@@ -6,12 +6,15 @@ import { Article, DailyFeed, FeedManifest } from "./types";
 import {
   loadBookmarks,
   loadDismissedIds,
+  loadLikedIds,
   loadReadIds,
   loadTheme,
   saveBookmarks,
   saveDismissedIds,
+  saveLikedIds,
   saveReadIds,
   saveTheme,
+  sendFeedback,
 } from "./utils/storage";
 
 export function App() {
@@ -24,12 +27,14 @@ export function App() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [selectedSource, setSelectedSource] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState<string>("");
+  const [sortMode, setSortMode] = useState<"recommended" | "latest">("recommended");
   const [hideRead, setHideRead] = useState<boolean>(false);
   const [mobileNavOpen, setMobileNavOpen] = useState<boolean>(false);
 
   const [readIds, setReadIds] = useState<Set<string>>(() => loadReadIds());
   const [bookmarks, setBookmarks] = useState<Record<string, Article>>(() => loadBookmarks());
   const [dismissedIds, setDismissedIds] = useState<Set<string>>(() => loadDismissedIds());
+  const [likedIds, setLikedIds] = useState<Set<string>>(() => loadLikedIds());
   const [theme, setTheme] = useState<"dark" | "light">(() => loadTheme());
 
   useEffect(() => {
@@ -138,7 +143,7 @@ export function App() {
     const query = searchQuery.trim().toLowerCase();
     const domainGroup = domainGroupMap.get(selectedCategory);
 
-    return base.filter((art) => {
+    const filtered = base.filter((art) => {
       if (domainGroup) {
         if (!domainGroup.ids.has(art.category_id)) return false;
       } else if (
@@ -164,6 +169,16 @@ export function App() {
       }
       return true;
     });
+
+    return [...filtered].sort((a, b) => {
+      if (sortMode === "latest") {
+        return b.published_at.localeCompare(a.published_at);
+      }
+      const scoreA = a.personalized_score ?? a.relevance_score;
+      const scoreB = b.personalized_score ?? b.relevance_score;
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.published_at.localeCompare(a.published_at);
+    });
   }, [
     bookmarkList,
     dailyArticles,
@@ -173,6 +188,7 @@ export function App() {
     searchQuery,
     selectedCategory,
     selectedSource,
+    sortMode,
   ]);
 
   const activeCategoryLabel = useMemo(() => {
@@ -214,13 +230,33 @@ export function App() {
     });
   }
 
-  function handleDismiss(id: string) {
+  function handleToggleLike(article: Article) {
+    const isCurrentlyLiked = likedIds.has(article.id);
+    setLikedIds((prev) => {
+      const next = new Set(prev);
+      if (isCurrentlyLiked) next.delete(article.id);
+      else next.add(article.id);
+      saveLikedIds(next);
+      return next;
+    });
+    void sendFeedback(isCurrentlyLiked ? "unlike" : "like", article);
+  }
+
+  function handleDismiss(article: Article) {
     setDismissedIds((prev) => {
       const next = new Set(prev);
-      next.add(id);
+      next.add(article.id);
       saveDismissedIds(next);
       return next;
     });
+    setLikedIds((prev) => {
+      if (!prev.has(article.id)) return prev;
+      const next = new Set(prev);
+      next.delete(article.id);
+      saveLikedIds(next);
+      return next;
+    });
+    void sendFeedback("dislike", article);
   }
 
   function handleRestoreDismissed() {
@@ -347,16 +383,34 @@ export function App() {
                 </button>
               )}
             </div>
-            {dismissedIds.size > 0 && (
-              <button
-                type="button"
-                className="clear-link"
-                onClick={handleRestoreDismissed}
-                title="Restore all permanently removed articles"
-              >
-                {dismissedIds.size} removed &middot; Restore
-              </button>
-            )}
+            <div className="active-bar-right">
+              <div className="sort-toggle" role="group" aria-label="Sort order">
+                <button
+                  type="button"
+                  className={`sort-btn ${sortMode === "recommended" ? "active" : ""}`}
+                  onClick={() => setSortMode("recommended")}
+                >
+                  Recommended
+                </button>
+                <button
+                  type="button"
+                  className={`sort-btn ${sortMode === "latest" ? "active" : ""}`}
+                  onClick={() => setSortMode("latest")}
+                >
+                  Latest
+                </button>
+              </div>
+              {dismissedIds.size > 0 && (
+                <button
+                  type="button"
+                  className="clear-link"
+                  onClick={handleRestoreDismissed}
+                  title="Restore all permanently removed articles"
+                >
+                  {dismissedIds.size} removed &middot; Restore
+                </button>
+              )}
+            </div>
           </div>
 
           {error && <div className="status-banner error">{error}</div>}
@@ -389,8 +443,10 @@ export function App() {
                 categoryName={categoryNameMap[article.category_id] ?? article.category_id}
                 isRead={readIds.has(article.id)}
                 isBookmarked={Boolean(bookmarks[article.id])}
+                isLiked={likedIds.has(article.id)}
                 onToggleRead={handleToggleRead}
                 onToggleBookmark={handleToggleBookmark}
+                onToggleLike={handleToggleLike}
                 onDismiss={handleDismiss}
                 onOpenArticle={handleOpenArticle}
               />
