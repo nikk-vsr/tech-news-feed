@@ -597,9 +597,62 @@ body {
   border-color: var(--gold);
 }
 
+.icon-btn.active-like {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
 .icon-btn.danger:hover {
   color: #f87171;
   border-color: #ef4444;
+}
+
+.recommend-reason {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+}
+
+.score-pill {
+  background: var(--accent-soft);
+  padding: 0.08rem 0.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+.active-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.sort-toggle {
+  display: inline-flex;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+}
+
+.sort-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sort-btn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .status-banner,
