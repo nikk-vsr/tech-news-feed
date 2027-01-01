@@ -26,6 +26,7 @@ export interface Article {
   published_at: string;
   category_id: string;
   summary: string;
+  image_url?: string | null;
   relevance_score: number;
   personalized_score?: number;
   recommend_reason?: string;
