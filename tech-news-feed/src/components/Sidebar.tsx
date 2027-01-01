@@ -1,4 +1,4 @@
-import { Bookmark, Building2, Layers, Sparkles, X } from "lucide-react";
+import { Bookmark, Building2, Hash, Layers, Sparkles, X } from "lucide-react";
 import { Category } from "../types";
 
 export interface DomainGroup {
@@ -35,8 +35,10 @@ interface SidebarProps {
   categories: Category[];
   selectedCategory: string;
   selectedSource: string | null;
+  selectedTag: string | null;
   countsByCategory: Record<string, number>;
   countsBySource: Array<[string, number]>;
+  trendingTags: Array<[string, number]>;
   totalCount: number;
   topPickCount: number;
   bookmarkCount: number;
@@ -44,14 +46,17 @@ interface SidebarProps {
   onCloseMobile: () => void;
   onSelectCategory: (categoryId: string) => void;
   onSelectSource: (source: string | null) => void;
+  onSelectTag: (tag: string | null) => void;
 }
 
 export function Sidebar({
   categories,
   selectedCategory,
   selectedSource,
+  selectedTag,
   countsByCategory,
   countsBySource,
+  trendingTags,
   totalCount,
   topPickCount,
   bookmarkCount,
@@ -59,6 +64,7 @@ export function Sidebar({
   onCloseMobile,
   onSelectCategory,
   onSelectSource,
+  onSelectTag,
 }: SidebarProps) {
   const categoryMap = new Map(categories.map((c) => [c.id, c]));
   const assignedIds = new Set(DOMAIN_GROUPS.flatMap((g) => g.categoryIds));
@@ -71,6 +77,11 @@ export function Sidebar({
 
   function handleSourceClick(src: string) {
     onSelectSource(selectedSource === src ? null : src);
+    onCloseMobile();
+  }
+
+  function handleTagClick(tag: string) {
+    onSelectTag(selectedTag === tag ? null : tag);
     onCloseMobile();
   }
 
@@ -154,13 +165,17 @@ export function Sidebar({
                     <button
                       key={cat.id}
                       type="button"
+                      data-cat={cat.id}
                       className={`nav-item ${selectedCategory === cat.id ? "active" : ""} ${
                         count === 0 ? "is-empty" : ""
                       }`}
                       onClick={() => handleCategoryClick(cat.id)}
                       title={cat.description}
                     >
-                      <span className="nav-label">{cat.name}</span>
+                      <span className="nav-label">
+                        <span className="cat-dot" />
+                        {cat.name}
+                      </span>
                       <span className="nav-count">{count}</span>
                     </button>
                   );
@@ -180,12 +195,16 @@ export function Sidebar({
                   <button
                     key={cat.id}
                     type="button"
+                    data-cat={cat.id}
                     className={`nav-item ${selectedCategory === cat.id ? "active" : ""} ${
                       count === 0 ? "is-empty" : ""
                     }`}
                     onClick={() => handleCategoryClick(cat.id)}
                   >
-                    <span className="nav-label">{cat.name}</span>
+                    <span className="nav-label">
+                      <span className="cat-dot" />
+                      {cat.name}
+                    </span>
                     <span className="nav-count">{count}</span>
                   </button>
                 );
@@ -194,11 +213,42 @@ export function Sidebar({
           </div>
         )}
 
+        {trendingTags.length > 0 && (
+          <div className="sidebar-section">
+            <div className="sidebar-heading-row">
+              <span className="sidebar-heading">
+                <Hash size={13} /> Trending Tags
+              </span>
+              {selectedTag && (
+                <button
+                  type="button"
+                  className="clear-link"
+                  onClick={() => onSelectTag(null)}
+                >
+                  Clear
+                </button>
+              )}
+            </div>
+            <div className="trending-tags-cloud">
+              {trendingTags.map(([tag, count]) => (
+                <button
+                  key={tag}
+                  type="button"
+                  className={`trend-tag-btn ${selectedTag === tag ? "active" : ""}`}
+                  onClick={() => handleTagClick(tag)}
+                >
+                  #{tag} ({count})
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
         {countsBySource.length > 0 && (
           <div className="sidebar-section">
             <div className="sidebar-heading-row">
               <span className="sidebar-heading">
-                <Building2 size={13} /> Sources &amp; Companies
+                <Building2 size={13} /> Sources
               </span>
               {selectedSource && (
                 <button
