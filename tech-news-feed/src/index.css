@@ -597,6 +597,11 @@ body {
   border-color: var(--gold);
 }
 
+.icon-btn.danger:hover {
+  color: #f87171;
+  border-color: #ef4444;
+}
+
 .status-banner,
 .empty-state {
   padding: 1.5rem;
